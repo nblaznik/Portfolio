@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Chess",
+    "note": "Former national U18 champion. Still dangerous with the white pieces.",
+    "image": null
+  },
+  {
+    "title": "Hermes",
+    "note": "Founded the largest sports committee at University College Utrecht.",
+    "image": null
+  },
+  {
+    "title": "Duke of Edinburgh",
+    "note": "Gold, silver and bronze awards — hiking, service, and stubbornness.",
+    "image": null
+  },
+  {
+    "title": "Add your sport",
+    "note": "Placeholder — edit src/content/sports/sports.json. Drop photos in sports/images/ and reference them by filename.",
+    "image": null
+  }
+]

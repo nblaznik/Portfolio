@@ -1,0 +1,8 @@
+[
+  {
+    "type": "youtube",
+    "id": "dQw4w9WgXcQ",
+    "title": "Placeholder track — replace me",
+    "note": "type can be \"youtube\" (id = video ID), \"soundcloud\" (id = full track URL) or \"spotify\" (id = spotify track/album URL)."
+  }
+]

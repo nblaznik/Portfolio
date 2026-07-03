@@ -1,0 +1,34 @@
+[
+  {
+    "title": "BECsplorer",
+    "year": "2020–2026",
+    "description": "Control and analysis suite for a cold-atom lab: runs the experiment, reconstructs holograms, segments spins, correlates parameters. Python + PyQt5, battle-tested on a real BEC machine.",
+    "tags": ["python", "pyqt5", "lab"],
+    "link": "https://github.com/nblaznik",
+    "image": null
+  },
+  {
+    "title": "Genetic triangle portraits",
+    "year": "2023",
+    "description": "A genetic algorithm that evolves a few hundred translucent triangles until they look like a face (or a lab, or a trophy). Powers the morphing background of my CV site.",
+    "tags": ["python", "generative", "art-adjacent"],
+    "link": "https://github.com/nblaznik/Genetic-Programming",
+    "image": null
+  },
+  {
+    "title": "Online CV",
+    "year": "2025",
+    "description": "Interactive CV with a scroll-driven triangle morph engine. React, Vite, Tailwind, Framer Motion.",
+    "tags": ["react", "web"],
+    "link": "https://nblaznik.github.io/OnlineCV/",
+    "image": null
+  },
+  {
+    "title": "Your next DIY project",
+    "year": "soon",
+    "description": "Placeholder — add ESP8266 contraptions, 3D prints, soldering adventures and other workshop output to src/content/projects/projects.json. Drop a photo in projects/images/ and reference it by filename.",
+    "tags": ["placeholder"],
+    "link": null,
+    "image": null
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "_readme": "Optional. Key = exact filename of an image in this folder. Without an entry, the filename becomes the title (my-cool-piece.png -> 'My cool piece').",
+  "example.png": {
+    "title": "Example title override",
+    "note": "Short caption shown under the piece."
+  }
+}

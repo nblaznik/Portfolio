@@ -1,0 +1,53 @@
+{
+  "blurb": "PhD candidate in experimental physics at Utrecht University. I work with ultracold sodium gases — Bose–Einstein condensates a hair above absolute zero — and build holographic imaging techniques to watch their spins dance. My happy place is where physics, computation and instrumentation collide.",
+  "thesis": {
+    "title": "Spin-resolved Holography in Ultracold Sodium Gases",
+    "institution": "Utrecht University",
+    "note": "PhD thesis · defense expected March 2026"
+  },
+  "highlights": [
+    {
+      "title": "Spin-resolved off-axis holography",
+      "note": "New imaging technique: one shot, full spin state of a quantum gas."
+    },
+    {
+      "title": "PCA-based phase reconstruction",
+      "note": "Background-inpainting pipelines that pull clean signals out of noisy holograms."
+    },
+    {
+      "title": "BECsplorer",
+      "note": "Python + PyQt5 suite for running the experiment and exploring spin dynamics.",
+      "link": "https://github.com/nblaznik"
+    },
+    {
+      "title": "Patent: background correction in holography",
+      "note": "Noise-reduction method, submitted 2025 (with A.P. Mosk)."
+    }
+  ],
+  "publications": [
+    {
+      "authors": "Blaznik, N., et al.",
+      "year": 2024,
+      "title": "Imaging spinor Bose gases using off-axis holography",
+      "venue": "Phys. Rev. A 110, 023303"
+    },
+    {
+      "authors": "Blaznik, N., et al.",
+      "year": 2025,
+      "title": "Polarization-sensitive imaging in magnetic environments",
+      "venue": "SciPost Physics Core (accepted)"
+    },
+    {
+      "authors": "Blaznik, N., et al.",
+      "year": 2025,
+      "title": "Coherent Spin Control and Zeeman-State Reconstruction in a Spin-1 Sodium Gas",
+      "venue": "in preparation"
+    },
+    {
+      "authors": "Blaznik, N., et al.",
+      "year": 2025,
+      "title": "Investigating Spin Diffusion in Spinor Bose Gases",
+      "venue": "in preparation"
+    }
+  ]
+}

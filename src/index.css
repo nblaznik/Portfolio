@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  @apply text-fg font-sans antialiased;
+  background: #0b0d10;
+}
+
+/* Full-window app height: dvh tracks mobile browser chrome, vh is the
+   fallback for browsers without it. */
+.app-h {
+  height: 100vh;
+  height: 100dvh;
+}
+
+/* Thin scrollbars that match the instrument panel. */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(232, 236, 239, 0.18);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
